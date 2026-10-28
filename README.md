@@ -277,7 +277,7 @@ Components are stateless. Fetch with the SDK, set `.data`, and the component ren
 | `getKpSublordChanges` | No dedicated component. The windows are a flat list, printed as a table by section 5 of the script |
 | `getVedicDailyReading` | `<roxy-vedic-daily>` the composed daily reading: panchanga, gochara, dasha and the finance area for the day |
 
-npm, React and Vue wrappers, the shadcn registry, and the theming tokens are all at [roxyapi.com/docs/ui](https://roxyapi.com/docs/ui).
+npm, the React and Vue packages, the shadcn registry, and the theming tokens are all at [roxyapi.com/docs/ui](https://roxyapi.com/docs/ui).
 
 ## Related endpoints in this domain
 
